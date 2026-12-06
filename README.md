@@ -166,6 +166,10 @@ appears on the day it starts.
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
 
+### 2026-11-15
+
+- **Community Discord.** Moved the story archive into a new forum with Local, National and International tags, backfilled the earlier stories and logged four tag corrections. Reworded the welcome line and two topic descriptions, created a Moderator role and archived one channel. This line is the seat's own report.
+
 ### 2026-11-11
 
 - **Chamber system.** The brief check shows 0 of 27 chambers passing: every brief is past its 30-day refresh date, so no chamber mounts until the briefs are refreshed. This line is the seat's own report.
