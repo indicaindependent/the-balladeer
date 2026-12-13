@@ -54,6 +54,14 @@ rather than guess: zero fit, weak signal, an unflagged tie, and a tie on a colli
 stop-on-tie (23 declared pairs on 2026-10-11). A stop is reported with the candidates and the
 reason, never resolved silently.
 
+**Layer 0, the hand.** The shared Layer 0 for every Gunslinger-pattern orchestrator is published as rules text with
+its hashes in [the Gunslinger's `layer-0/`](https://github.com/indicaindependent/gunslinger-multi-agent-orchestrator/tree/main/layer-0), measured on a live agent on 2026-12-13: `00_layer_0_the_hand.md`
+(`1448bab4…`) plus the operator gate `01_operator_gate.md` (`c2fbc6cc…`). Every answer opens with `Mounting Chamber
+NN: <title>`, `Unmounting Chamber X. Mounting Chamber Y` or `No chamber mounted.`, and a chamber answer ends with
+`Chamber: <title>, brief checked <date>` plus its sources. In that test 7 of 8 checks passed: the delete test failed
+once and has passed since the operator gate went in, and tie detection is a known limitation for Layer 0 v2.
+This seat's own install was not part of that test.
+
 **Correction log.** A wrong brief or a wrong routing is never overwritten. The assumption is
 named, the verified position is stated, the fix is made and the entry stays.
 
