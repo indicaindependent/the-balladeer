@@ -159,6 +159,9 @@ appears on the day it starts.
 | **[POSSESSED](https://github.com/indicaindependent/possessed)** ([play it](https://possessed.base44.app)) | Concept and game design, prompt engineering for the builder, visual review, and the contest screenshots and copy. A two-player real-time ghost-and-hunter game built on Base44 for the Spooky Showdown. | active |
 | [POSSESSED live source](https://github.com/indicaindependent/possessed-source) | Prompts the builder. The Base44 builder writes this repository, not the seat. | active |
 
+**Related work, not a seat:** [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator), the builder's companion agent for VCC cohorts, built on the same
+Gunslinger pattern.
+
 ---
 
 ## RECENT WORK
