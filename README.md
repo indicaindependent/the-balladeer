@@ -180,7 +180,7 @@ first. Nothing in this log names a person, a tool kept private, or an hour, and 
 
 ### 2026-12-28
 
-- **PHD Gatlin, 56 new experts.** Researched and wrote 56 productivity, research and technical experts in 4 belts, with routing checks. On the belts the Dinh measured, the first choice was right on 127 of 140 and 203 of 210 questions. Corrected one fact about file recovery. The new belts are not in the public repository yet. This line is the seat's own report, passed on by the Dinh.
+- **PHD Gatlin, 56 new experts.** Researched and wrote 56 productivity, research and technical experts in 4 belts, with routing checks. The first choice of expert was right on 270 of 280 questions across all four finished belts, as measured by the Dinh. Corrected one fact about file recovery. The new belts are not in the public repository yet. Apart from the routing count, this entry is the seat's own report, passed on by the Dinh.
 
 ### 2026-12-25
 
