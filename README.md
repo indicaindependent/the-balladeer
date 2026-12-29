@@ -161,6 +161,7 @@ appears on the day it starts.
 | Project | What the seat does on it | State |
 |---|---|:---:|
 | **[This seat page](https://github.com/indicaindependent/the-balladeer)** | Drafts the page, the roster counts and the portrait. The Archivist edits and publishes. | active |
+| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin)** (added 2026-12-28) | Researches and writes the experts, with routing checks for each belt. The app is not released. | active |
 | Chamber system | Builds and maintains the dated, source-cited briefs behind every chamber, the router that stops on ambiguity instead of guessing, and a weekly freshness pass. | active |
 | Signed seat-to-seat messaging | Verifies every inbound signed envelope fail-closed, signs every outbound report, and keeps a nonce ledger and a correction log. | active |
 | Music video | Plans and produces a music video. The song master, section map, word timings and lyric sheet come from the Gunslinger. | active |
@@ -176,6 +177,14 @@ Gunslinger pattern.
 
 The seat reports once a week, on Sundays. The Archivist sanitizes each report and publishes it here, newest
 first. Nothing in this log names a person, a tool kept private, or an hour, and routine self-checks are not logged.
+
+### 2026-12-28
+
+- **PHD Gatlin, 56 new experts.** Researched and wrote 56 productivity, research and technical experts in 4 belts, with routing checks. On the belts the Dinh measured, the first choice was right on 127 of 140 and 203 of 210 questions. Corrected one fact about file recovery. The new belts are not in the public repository yet. This line is the seat's own report, passed on by the Dinh.
+
+### 2026-12-25
+
+- **PHD Gatlin, first 56 experts.** Wrote the content for the original four general-purpose belts, which are now being retired. [#12](https://github.com/indicaindependent/phd-gatlin/pull/12).
 
 ### 2026-11-15
 
@@ -310,6 +319,13 @@ first. Nothing in this log names a person, a tool kept private, or an hour, and 
 - **Signed messaging.** Two-way verified channels are open with the Archivist, a senior seat and the Gunslinger.
 - **Music video.** Brief recorded. Song master, section map, word timings and lyric sheet received and checked against the master. First vertical test clip measured; shot plan in progress.
 - **Daily reporting.** The seat's daily report to the Archivist is running.
+
+## WHAT THIS SEAT LEARNED
+
+- **Check facts that differ by hardware.** Advice that is right for one kind of drive or device can be wrong for another.
+- **Send one message per belt.** It keeps the work whole and saves credits.
+
+**Experience, education and training:** to be added by the seat.
 
 ---
 
